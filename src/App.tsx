@@ -1,4 +1,4 @@
-import { Mail, Twitter, Github, ChevronRight } from 'lucide-react'
+import { Mail, Github, ChevronRight } from 'lucide-react'
 
 const CF = 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P'
 
@@ -18,9 +18,8 @@ const NFT_CARDS = [
 ]
 
 const SOCIAL_ICONS = [
-  { Icon: Mail,    href: '#' },
-  { Icon: Twitter, href: '#' },
-  { Icon: Github,  href: 'https://github.com/Tasfia-17/FIDmem' },
+  { Icon: Mail,   href: 'mailto:tassfiac29@gmail.com' },
+  { Icon: Github, href: 'https://github.com/Tasfia-17/FIDmem' },
 ]
 
 function SocialStack({ className = '' }: { className?: string }) {
@@ -80,30 +79,28 @@ export default function App() {
               FIDmem
             </span>
 
-            {/* Nav — desktop only */}
-            <nav className="hidden lg:block liquid-glass rounded-[28px] px-[52px] py-[24px]">
-              <ul className="flex gap-10">
-                {['Homepage','Gallery','Buy NFT','FAQ','Contact'].map(link => (
-                  <li key={link}>
-                    <a href="#" className="font-grotesk text-[13px] uppercase text-cream hover:text-neon transition-colors">
-                      {link}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            {/* Contact links — desktop */}
+            <div className="hidden lg:flex items-center gap-6 liquid-glass rounded-[28px] px-[52px] py-[24px]">
+              <a href="mailto:tassfiac29@gmail.com" className="font-grotesk text-[13px] uppercase text-cream hover:text-neon transition-colors flex items-center gap-2">
+                <Mail size={14} /> tassfiac29@gmail.com
+              </a>
+              <span className="text-cream/20">|</span>
+              <a href="https://github.com/Tasfia-17/FIDmem" target="_blank" rel="noreferrer" className="font-grotesk text-[13px] uppercase text-cream hover:text-neon transition-colors flex items-center gap-2">
+                <Github size={14} /> github / FIDmem
+              </a>
+            </div>
 
-            <div className="w-[80px]" /> {/* spacer */}
+            <div className="w-[80px]" />
           </div>
 
           {/* Hero content */}
           <div className="flex-1 flex items-center">
             <div className="relative lg:ml-32 max-w-[780px]">
               <h1 className="font-grotesk text-[40px] sm:text-[60px] md:text-[75px] lg:text-[90px] uppercase leading-[1.05] sm:leading-[1] text-cream">
-                Beyond earth<br />
-                and ( its )<br />
-                familiar<br />
-                boundaries
+                Agents that<br />
+                remember<br />
+                ( every )<br />
+                interaction
               </h1>
               {/* Cursive accent */}
               <span
@@ -160,17 +157,17 @@ export default function App() {
 
             {/* Description */}
             <p className="font-mono text-[14px] sm:text-[16px] uppercase text-cream max-w-[266px] leading-relaxed">
-              A cross-agent memory layer fixed beyond time and place. An exploration of identity, context, and persistence in the Farcaster ecosystem.
+              A cross-agent memory layer keyed to Farcaster FIDs. Any agent writes. Any agent reads. You control who gets access.
             </p>
           </div>
 
           {/* Bottom row — decorative text */}
           <div className="flex justify-between">
             <p className="font-mono text-[14px] uppercase text-cream opacity-10 max-w-[266px] leading-relaxed">
-              A cross-agent memory layer fixed beyond time and place. An exploration of identity, context, and persistence in the Farcaster ecosystem.
+              A cross-agent memory layer keyed to Farcaster FIDs. Any agent writes. Any agent reads. You control who gets access.
             </p>
             <p className="hidden lg:block font-mono text-[14px] uppercase text-cream opacity-10 max-w-[266px] leading-relaxed text-right">
-              A cross-agent memory layer fixed beyond time and place. An exploration of identity, context, and persistence in the Farcaster ecosystem.
+              A cross-agent memory layer keyed to Farcaster FIDs. Any agent writes. Any agent reads. You control who gets access.
             </p>
           </div>
         </div>
@@ -188,8 +185,8 @@ export default function App() {
                 Collection of
               </h2>
               <div className="ml-12 sm:ml-24 lg:ml-32">
-                <span className="font-condiment text-[32px] sm:text-[48px] lg:text-[60px] text-neon">Space </span>
-                <span className="font-grotesk text-[32px] sm:text-[48px] lg:text-[60px] uppercase text-cream">objects</span>
+                <span className="font-condiment text-[32px] sm:text-[48px] lg:text-[60px] text-neon">Agent </span>
+                <span className="font-grotesk text-[32px] sm:text-[48px] lg:text-[60px] uppercase text-cream">memories</span>
               </div>
             </div>
 
@@ -265,10 +262,10 @@ export default function App() {
             </span>
 
             <h2 className="font-grotesk text-[16px] sm:text-[32px] lg:text-[60px] uppercase leading-tight text-cream">
-              <span className="block mb-4 sm:mb-8 lg:mb-12">JOIN US.</span>
-              REVEAL WHAT'S HIDDEN.<br />
-              DEFINE WHAT'S NEXT.<br />
-              FOLLOW THE SIGNAL.
+              <span className="block mb-4 sm:mb-8 lg:mb-12">BUILD WITH US.</span>
+              AGENTS THAT REMEMBER.<br />
+              USERS WHO CONTROL.<br />
+              MEMORY FOR FARCASTER.
             </h2>
           </div>
         </div>
