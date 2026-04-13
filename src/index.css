@@ -18,6 +18,10 @@ body {
   overflow-x: hidden;
 }
 
+.not-uppercase {
+  text-transform: none !important;
+}
+
 .liquid-glass {
   background: rgba(255, 255, 255, 0.01);
   background-blend-mode: luminosity;
